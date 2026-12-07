@@ -13,7 +13,7 @@
 | (alternative link to acceleration sensor, cheaper, but from china. I only want one or the other, not both) | £6.30 | [AliExpress](https://www.aliexpress.com/item/1005004243190853.html) |
 | Auto Bed Leveling Sensor For 3D Printer | £9.79 | [Amazon](https://www.amazon.co.uk/DollaTek-Transparent-Leveling-Printing-Precision/dp/B09CGTK84W) |
 | USB Wii sensor bar | £7 | [Amazon](https://www.amazon.co.uk/Wii-Sensor-Bar-Nintendo-Compatible/dp/B0F3331WSC) |
-| Pistol cases for Wii-motes | £10 | [Amazon](https://www.amazon.co.uk/portal/customer-reviews/B00FJ2KNZG/) |
+| Pistol cases for Wii-motes | £10 | [Amazon](https://www.amazon.co.uk/OSTENT-Shooting-Compatible-Nintendo-Controller/dp/B00FJ2KNZG) |
 
 
 ## Books
