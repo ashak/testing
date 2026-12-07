@@ -18,7 +18,7 @@
 | Most important                                   |
 | ------------------------------------------------ |
 | Star Trek Coda: Moments Asunder                  |
-| ------------------------------------------------ |
+
 | optional extras                                  |
 | ------------------------------------------------ |
 | Star Trek The Next Generation: Collateral Damage |
